@@ -1,10 +1,7 @@
-name = "v20251104"
+name = "edgetunnel"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
-
-# 添加下面这一行，允许 Worker 对自身 zone 的 fetch() 走公网入口
-compatibility_flags = ["global_fetch_strictly_public"]
 
 [[kv_namespaces]]
 binding = "KV"
